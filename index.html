@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhatti Trucking LLC</title>
+  <meta name="description" content="Reliable freight hauling across the USA. Dry van, reefer, and flatbed services with a safety‑first culture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{ --brand:#0f172a; --accent:#f59e0b; }
+    html{ scroll-behavior:smooth; }
+    body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    .container{ max-width: 1120px; }
+    .glass{ backdrop-filter: blur(8px); background: rgba(15,23,42,.55); }
+    .shadow-soft{ box-shadow: 0 10px 30px rgba(2,6,23,.25); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50">
+    <div class="mx-auto container px-4">
+      <div class="flex items-center justify-between py-4">
+        <a href="#home" class="flex items-center gap-3">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400 text-slate-900 font-black">BT</span>
+          <div class="leading-tight">
+            <div class="font-extrabold tracking-tight text-slate-900 text-xl">Bhatti Trucking LLC</div>
+            <div class="text-xs text-slate-500">Safety • Reliability • On‑Time</div>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#services" class="hover:text-amber-600">Services</a>
+          <a href="#safety" class="hover:text-amber-600">Safety</a>
+          <a href="#careers" class="hover:text-amber-600">Careers</a>
+          <a href="#contact" class="hover:text-amber-600">Contact</a>
+          <a href="#quote" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-slate-900 font-semibold shadow-soft hover:bg-amber-400">Get a Quote</a>
+        </nav>
+        <button id="mobileBtn" class="md:hidden inline-flex items-center justify-center rounded-xl p-2 hover:bg-slate-100" aria-label="Open menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <div class="container mx-auto px-4 py-3 grid gap-3 text-sm">
+        <a href="#services" class="hover:text-amber-600">Services</a>
+        <a href="#safety" class="hover:text-amber-600">Safety</a>
+        <a href="#careers" class="hover:text-amber-600">Careers</a>
+        <a href="#contact" class="hover:text-amber-600">Contact</a>
+        <a href="#quote" class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-slate-900 font-semibold shadow-soft hover:bg-amber-400">Get a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
+    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(1000px 400px at 10% 20%, rgba(245,158,11,.5), transparent), radial-gradient(800px 300px at 90% 30%, rgba(59,130,246,.35), transparent);"></div>
+    <div class="relative container mx-auto px-4 py-24 md:py-32">
+      <div class="glass rounded-3xl p-8 md:p-12 text-white shadow-soft">
+        <p class="uppercase tracking-[0.2em] text-amber-300 text-xs md:text-sm font-semibold">Nationwide Freight Solutions</p>
+        <h1 class="mt-3 text-3xl md:text-5xl font-extrabold tracking-tight">On‑Time. Every Time.</h1>
+        <p class="mt-4 text-slate-200 max-w-2xl">Bhatti Trucking LLC provides dependable dry van, refrigerated, and flatbed transport with a safety‑first culture and real‑time updates.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#quote" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-3 text-slate-900 font-semibold shadow-soft hover:bg-amber-400">Request a Quote</a>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-white/10 px-5 py-3 font-semibold hover:bg-white/20">Contact</a>
+        </div>
+        <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-xs md:text-sm text-slate-200">
+          <div class="rounded-xl bg-white/5 p-4"><div class="font-bold text-white">24/7</div><div>Customer Support</div></div>
+          <div class="rounded-xl bg-white/5 p-4"><div class="font-bold text-white">99.2%</div><div>On‑Time Delivery</div></div>
+          <div class="rounded-xl bg-white/5 p-4"><div class="font-bold text-white">ELD</div><div>FMCSA Compliant</div></div>
+          <div class="rounded-xl bg-white/5 p-4"><div class="font-bold text-white">GPS</div><div>Real‑Time Tracking</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="container mx-auto px-4 py-16">
+    <div class="max-w-2xl">
+      <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Freight Services</h2>
+      <p class="mt-2 text-slate-600">Flexible capacity for seasonal surges and dedicated lanes. We tailor solutions around your timeline and load requirements.</p>
+    </div>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <div class="flex items-center gap-3">
+          <div class="rounded-xl bg-amber-100 p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13v10H3z"/><path d="M16 10h4l1 2v5h-5z"/><path d="M7 17h.01M13 17h.01"/></svg>
+          </div>
+          <h3 class="font-bold text-lg">Dry Van</h3>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">General freight with sealed, weather‑protected trailers. Ideal for consumer goods and palletized loads.</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <div class="flex items-center gap-3">
+          <div class="rounded-xl bg-amber-100 p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v10H3z"/><path d="M7 7v10M17 7v10"/></svg>
+          </div>
+          <h3 class="font-bold text-lg">Reefer</h3>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">Temperature‑controlled transport for food, pharma, and perishables with continuous monitoring.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <div class="flex items-center gap-3">
+          <div class="rounded-xl bg-amber-100 p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14h18"/><path d="M3 14l3-5h12l3 5"/><path d="M7 14v3M17 14v3"/></svg>
+          </div>
+          <h3 class="font-bold text-lg">Flatbed</h3>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">Open‑deck solutions for oversized, steel, and building materials with certified securement.</p>
+      </div>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-8 items-start">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <h4 class="font-semibold">Capabilities</h4>
+        <ul class="mt-3 grid gap-2 text-sm text-slate-600 list-disc list-inside">
+          <li>FTL & LTL</li>
+          <li>Drop & hook, dedicated lanes</li>
+          <li>Expedited & time‑critical</li>
+          <li>Hazmat‑ready drivers (upon request)</li>
+          <li>Real‑time GPS load tracking</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <h4 class="font-semibold">Service Area</h4>
+        <p class="mt-3 text-sm text-slate-600">Lower 48 states with core lanes across Midwest ↔ Northeast ↔ Southeast. Ask about cross‑border options.</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-slate-100 px-3 py-1">Midwest</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1">Northeast</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1">Southeast</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1">Texas</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1">West Coast (by appt.)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY & FLEET -->
+  <section id="safety" class="bg-white border-y border-slate-200">
+    <div class="container mx-auto px-4 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Safety & Compliance</h2>
+          <p class="mt-3 text-slate-600">We maintain rigorous pre‑trip inspections, ELD compliance, and continuous training. Our culture puts people and freight first.</p>
+          <ul class="mt-4 grid gap-2 text-sm text-slate-700 list-disc list-inside">
+            <li>FMCSA compliant • ELD with geofencing alerts</li>
+            <li>Quarterly safety audits and scorecards</li>
+            <li>Preventative maintenance program</li>
+            <li>Cargo & liability insurance certificates on request</li>
+          </ul>
+          <div class="mt-6 grid grid-cols-2 gap-4 text-center">
+            <div class="rounded-2xl bg-slate-50 p-5 border border-slate-200">
+              <div class="text-3xl font-extrabold text-slate-900">0</div>
+              <div class="text-xs text-slate-500">Recordable incidents (YTD)</div>
+            </div>
+            <div class="rounded-2xl bg-slate-50 p-5 border border-slate-200">
+              <div class="text-3xl font-extrabold text-slate-900">99%</div>
+              <div class="text-xs text-slate-500">DOT inspections passed</div>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-900 to-slate-800 p-6 text-white shadow-soft">
+          <h3 class="font-bold">Company Details</h3>
+          <div class="mt-3 grid gap-3 text-sm">
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+              <span class="text-slate-300">MC#</span>
+              <span class="font-semibold">Your MC Number</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+              <span class="text-slate-300">DOT#</span>
+              <span class="font-semibold">Your DOT Number</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+              <span class="text-slate-300">Insurance</span>
+              <span class="font-semibold">COI available on request</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-slate-300">HQ</span>
+              <span class="font-semibold">City, State</span>
+            </div>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-amber-500 px-5 py-3 font-semibold text-slate-900 hover:bg-amber-400">Request COI / References</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREERS -->
+  <section id="careers" class="container mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Drive With Us</h2>
+        <p class="mt-3 text-slate-600">We’re hiring safe, professional CDL‑A drivers. Competitive pay, weekly home time, and modern, well‑maintained equipment.</p>
+        <ul class="mt-4 grid gap-2 text-sm text-slate-700 list-disc list-inside">
+          <li>W2 or 1099 options</li>
+          <li>Fuel cards & toll transponders</li>
+          <li>Bonuses for safety and on‑time performance</li>
+        </ul>
+        <a href="#quote" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-semibold text-white hover:bg-slate-800">Apply Now</a>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
+        <h3 class="font-semibold">Current Openings</h3>
+        <div class="mt-4 grid gap-4 text-sm">
+          <div class="rounded-xl border border-slate-200 p-4">
+            <div class="font-semibold">CDL‑A OTR — Dry Van</div>
+            <div class="text-slate-500">Nationwide | Weekly miles: 2,500–3,000</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 p-4">
+            <div class="font-semibold">CDL‑A Regional — Reefer</div>
+            <div class="text-slate-500">Midwest / Southeast lanes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & QUOTE -->
+  <section id="quote" class="bg-slate-900 text-white">
+    <div class="container mx-auto px-4 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">Request a Quote</h2>
+          <p class="mt-3 text-slate-300">Tell us about your shipment and we’ll get back quickly with pricing and ETA.</p>
+          <form id="quoteForm" class="mt-6 grid gap-4">
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm text-slate-300">Your Name</label>
+                <input name="name" required class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Jane Doe" />
+              </div>
+              <div>
+                <label class="text-sm text-slate-300">Email</label>
+                <input type="email" name="email" required class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="you@company.com" />
+              </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm text-slate-300">Pickup City, State</label>
+                <input name="pickup" required class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Chicago, IL" />
+              </div>
+              <div>
+                <label class="text-sm text-slate-300">Delivery City, State</label>
+                <input name="drop" required class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Atlanta, GA" />
+              </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm text-slate-300">Equipment</label>
+                <select name="equipment" class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+                  <option>Dry Van</option>
+                  <option>Reefer</option>
+                  <option>Flatbed</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-sm text-slate-300">Weight (lbs)</label>
+                <input type="number" name="weight" class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="42000" />
+              </div>
+            </div>
+            <div>
+              <label class="text-sm text-slate-300">Notes</label>
+              <textarea name="notes" rows="3" class="mt-1 w-full rounded-xl border border-white/10 bg-white/10 p-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500" placeholder="Pickup date/time, special instructions"></textarea>
+            </div>
+            <button class="inline-flex items-center justify-center rounded-xl bg-amber-500 px-5 py-3 font-semibold text-slate-900 hover:bg-amber-400" type="submit">Send Request</button>
+            <p id="formMsg" class="hidden text-sm"></p>
+          </form>
+        </div>
+        <div id="contact" class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-bold">Contact</h3>
+          <div class="mt-4 grid gap-3 text-sm text-slate-200">
+            <div class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <a id="emailLink" href="mailto:Roy.adam6812@gmail.com" class="hover:underline">Roy.adam6812@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 12l4.243-4.243M6.343 7.343L10.586 12l-4.243 4.243"/></svg>
+              <span>Mon–Fri 7am–7pm CT • 24/7 Dispatch</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 7 7 13 7 13s7-6 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <span>City, State</span>
+            </div>
+          </div>
+          <div class="mt-6 grid grid-cols-2 gap-3 text-xs">
+            <a href="#" class="rounded-xl border border-white/10 bg-white/10 px-4 py-2 text-center hover:bg-white/20">Shippers</a>
+            <a href="#careers" class="rounded-xl border border-white/10 bg-white/10 px-4 py-2 text-center hover:bg-white/20">Drivers</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="container mx-auto px-4 py-10 text-sm text-slate-600">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <div class="font-bold text-slate-900">Bhatti Trucking LLC</div>
+          <div>MC# Your MC • DOT# Your DOT</div>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="#home" class="hover:text-slate-900">Home</a>
+          <a href="#services" class="hover:text-slate-900">Services</a>
+          <a href="#careers" class="hover:text-slate-900">Careers</a>
+          <a href="#contact" class="hover:text-slate-900">Contact</a>
+        </div>
+      </div>
+      <div class="mt-6 text-xs">© <span id="year"></span> Bhatti Trucking LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileBtn?.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Quote form: opens mailto with prefilled body
+    const quoteForm = document.getElementById('quoteForm');
+    const formMsg = document.getElementById('formMsg');
+    const toEmail = 'Roy.adam6812@gmail.com'; // updated email
+    quoteForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(quoteForm);
+      const lines = [
+        `New Quote Request from ${data.get('name')}`,
+        '',
+        `Email: ${data.get('email')}`,
+        `Pickup: ${data.get('pickup')}`,
+        `Delivery: ${data.get('drop')}`,
+        `Equipment: ${data.get('equipment')}`,
+        `Weight: ${data.get('weight') || 'N/A'} lbs`,
+        '',
+        `Notes:`,
+        `${data.get('notes') || ''}`,
+      ].join('\n');
+      const subject = encodeURIComponent('Freight Quote Request — Bhatti Trucking LLC');
+      const body = encodeURIComponent(lines);
+      window.location.href = `mailto:${toEmail}?subject=${subject}&body=${body}`;
+      formMsg.classList.remove('hidden');
+      formMsg.textContent = 'Your email app should have opened. If not, email us at ' + toEmail + '.';
+    });
+  </script>
+</body>
+</html>
